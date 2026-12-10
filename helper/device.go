@@ -16,7 +16,7 @@ type deviceProfile struct {
 }
 
 var supportedDevices = map[string]deviceProfile{
-	"390": {name: "Kobo Libra Colour", firmware: "4.46.23852", hostname: "kobo-libra-colour", linksMode: 0755, wifiInterfaces: []string{"wlan*"}},
+	"390": {name: "Kobo Libra Colour", firmware: "4.46.23852", hostname: "kobo-libra-colour", linksMode: 0755, wifiInterfaces: []string{"wlan*"}, netfilterMode: "off"},
 	"376": {name: "Kobo Clara HD", firmware: "4.38.23852", hostname: "kobo-clara-hd", linksMode: 0775, wifiInterfaces: []string{"wlan*", "eth0"}, netfilterMode: "off"},
 }
 

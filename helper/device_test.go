@@ -58,7 +58,7 @@ func TestPrepareInstallsModelHostnameWithoutBookStorageDependency(t *testing.T) 
 			if !strings.Contains(string(data), "--hostname="+tc.hostname) {
 				t.Fatalf("wrong generated hostname: %s", data)
 			}
-			if got := strings.Contains(string(data), "--netfilter-mode=off"); got != (tc.model == "376") {
+			if !strings.Contains(string(data), "--netfilter-mode=off") {
 				t.Fatalf("wrong model-specific firewall setting: %s", data)
 			}
 			if strings.Contains(string(data), "/mnt/onboard") {
